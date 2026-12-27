@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:amethyst_shard",
+    "minecraft:amethyst_shard",
+    "minecraft:soul_sand"
+  ],
+  "result": {
+    "id": "minecraft:echo_shard",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "soulsmith_item": "shard"
+      },
+      "minecraft:item_name": "Soul Shard",
+      "minecraft:enchantment_glint_override": true
+    }
+  }
+}

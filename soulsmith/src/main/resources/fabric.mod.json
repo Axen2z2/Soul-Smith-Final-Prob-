@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "soulsmith",
+  "version": "${version}",
+  "name": "Soulsmith",
+  "description": "Weapons bind Spirits that grow through combat and grant active abilities.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.soulsmith.SoulsmithMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

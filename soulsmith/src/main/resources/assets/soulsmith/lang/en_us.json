@@ -1,0 +1,23 @@
+{
+  "item.soulsmith.soul_bottle": "Soul Bottle",
+  "item.soulsmith.soul_shard": "Soul Shard",
+  "key.soulsmith.activate": "Activate Spirit",
+  "spirit.soulsmith.ember": "Ember",
+  "spirit.soulsmith.tempest": "Tempest",
+  "spirit.soulsmith.bastion": "Bastion",
+  "spirit.soulsmith.phantom": "Phantom",
+  "tooltip.soulsmith.spirit": "%s Spirit, Tier %s",
+  "tooltip.soulsmith.stats": "XP %s, Charge %s/100",
+  "tooltip.soulsmith.imprint": "Imprint: %s",
+  "message.soulsmith.activated": "%s unleashed",
+  "message.soulsmith.cooldown": "Cooling down: %ss",
+  "message.soulsmith.no_charge": "Not enough charge (%s/%s)",
+  "message.soulsmith.no_spirit": "This item has no Spirit",
+  "message.soulsmith.bound": "%s Spirit bound",
+  "message.soulsmith.already_bound": "This weapon already has a Spirit",
+  "message.soulsmith.wrong_weapon": "The %s Spirit cannot bind to this item",
+  "message.soulsmith.imprinted": "Captured a %s imprint",
+  "message.soulsmith.xp": "Spirit XP %s, Tier %s",
+  "message.soulsmith.reloaded": "Soulsmith config reloaded",
+  "message.soulsmith.reload_failed": "Config is invalid, keeping previous settings (see log)"
+}
