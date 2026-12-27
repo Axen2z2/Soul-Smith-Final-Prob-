@@ -1,4 +1,3 @@
-
 name: build
 on: [push, workflow_dispatch]
 jobs:
@@ -10,9 +9,14 @@ jobs:
         with:
           distribution: temurin
           java-version: 25
-      - run: bash gradlew build --stacktrace
+      - name: Build
+        run: |
+          for z in *.zip; do if [ -f "$z" ]; then unzip -qo "$z"; fi; done
+          found=$(find . -name gradlew -type f | head -n 1)
+          if [ -z "$found" ]; then echo "gradlew was not uploaded"; ls -R; exit 1; fi
+          cd "$(dirname "$found")"
+          bash gradlew build --stacktrace
       - uses: actions/upload-artifact@v4
         with:
           name: soulsmith-jar
-          path: build/libs/*.jar
- 
+          path: "**/build/libs/*.jar"
